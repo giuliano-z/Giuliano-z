@@ -35,12 +35,18 @@ Since October 2026 I run [Zelwex](https://zelwex.com), a venture with friends th
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Public projects
+
+**⚽ [horizonte-de-gol](https://github.com/giuliano-z/horizonte-de-gol)** — Football prediction engine · [live site](https://web-production-3faf86b5.up.railway.app)
+Layered model (Elo, Dixon-Coles, calibrated contextual factors) plus a vectorised Monte Carlo that plays a 48-team World Cup 100,000 times in ~1.5 s. Every layer is backtested out of sample: frozen before the 2026 World Cup, it had the real final as the most likely one. Clean architecture, `mypy --strict`, ~600 tests with Hypothesis, and a server-rendered site with no JavaScript and a strict CSP.
+`Python` `NumPy` `SciPy` `FastAPI` `Hypothesis` `Docker`
 
 **🔐 [stegomail](https://github.com/giuliano-z/stegomail)** — Private email messaging
 Diffie-Hellman key exchange, AES-256-CBC encryption and LSB steganography over PNG images
